@@ -8,7 +8,7 @@ export class AppManager{
     createTask(title, description, notes, dueDate, priority, projectId, isComplete){
         const newTask = new Task(crypto.randomUUID(),title, description, notes, dueDate, priority, projectId, isComplete);
         
-        this.storage.addTask(newTask);
+        return this.storage.addTask(newTask);
     }
 
     retriveTask(taskId){
@@ -17,5 +17,13 @@ export class AppManager{
 
     retriveTasks(){
         return this.storage.getTasks();
+    }
+
+    deleteTask(taskId){
+        return this.storage.deleteTaskById(taskId);
+    }
+
+    updateTask(taskId, updatedFields){
+        return this.storage.updateTask(taskId, updatedFields);
     }
 }
