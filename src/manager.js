@@ -31,6 +31,7 @@ export class AppManager{
         if(!retrievedTask) {
             console.warn(`Task ${taskId} not found`);
         }
+        return retrievedTask;
     }
 
     getAllTasks(){
@@ -75,6 +76,7 @@ export class AppManager{
         if (!retrievedProject) {
             console.warn(`Project ${projectId} not found`);
         }
+        return retrievedProject;
     }
 
     getAllProjects(){
