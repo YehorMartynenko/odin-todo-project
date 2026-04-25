@@ -5,11 +5,16 @@ const appStorage = new Storage();
 
 const appManager = new AppManager(appStorage);
 
-// appManager.createTask("Title1", "Desc", "Notes", "Date", "priority", "projectId", "isComplete");
-// appManager.createTask("Title2", "Desc", "Notes", "Date", "priority", "projectId", "isComplete");
-// appManager.createTask("Title3", "Desc", "Notes", "Date", "priority", "projectId", "isComplete");
+// appManager.addProject({ title: "School", description: "School related todos" });
+// appManager.addProject({title: "Self-improvement", notes: "some notes"});
+// appManager.addProject({title: "Hobbies" });
 
-// appManager.retriveTask("b54086b0-fb7d-4fc9-83d1-5ba6c72075a2");
-// appManager.deleteTask("b54086b0-fb7d-4fc9-83d1-5ba6c72075a2");
+// appManager.addTask({  });
+// appManager.addTask({ title: "Do homework", projectId: "cbf628d9-18c0-4fb2-ba76-5b21fe3b1aa9" });
+// appManager.addTask({ title: "Return book to the library", projectId: "cbf628d9-18c0-4fb2-ba76-5b21fe3b1aa9" });
+// appManager.addTask({ title: "Do workout", projectId: "20e7fb46-40ef-49db-91d1-18c1dc079ca1" });
 
-// appManager.updateTask("12057ea5-283f-4c09-abea-e1f2f5d93b9c", {title: "NewTitle"});
+// appManager.retriveAllTasksByProjectId("20e7fb46-40ef-49db-91d1-18c1dc079ca1");
+
+appManager.deleteTask("2ee18330-cc70-4aea-a27c-a1592f0bb8dc");
+

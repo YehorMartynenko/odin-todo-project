@@ -1,5 +1,5 @@
 export class Task {
-    constructor(id, title = "No title", description, notes, dueDate, priority, projectId, isComplete = false){
+    constructor(id, title, description, notes, dueDate, priority, projectId, isComplete = false){
         this.id = id;
         this.title = title;
         this.description = description;
